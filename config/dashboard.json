@@ -1,0 +1,29 @@
+{
+    "title": "Observability Lab Dashboard",
+    "panels": [
+        {
+            "title": "Latency P50/P95/P99",
+            "type": "timeseries"
+        },
+        {
+            "title": "Traffic (request count or QPS)",
+            "type": "timeseries"
+        },
+        {
+            "title": "Error rate with breakdown",
+            "type": "timeseries"
+        },
+        {
+            "title": "Cost over time",
+            "type": "timeseries"
+        },
+        {
+            "title": "Tokens in/out",
+            "type": "timeseries"
+        },
+        {
+            "title": "Quality proxy",
+            "type": "timeseries"
+        }
+    ]
+}
