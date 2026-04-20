@@ -2,26 +2,22 @@
 
 > **Instruction**: Fill in all sections below. This report is designed to be parsed by an automated grading assistant. Ensure all tags (e.g., `[GROUP_NAME]`) are preserved.
 
-## 1. Team Metadata
-- [GROUP_NAME]: Group 1
-- [REPO_URL]: https://github.com/group-1/lab13
+## 1. Project Metadata
+- [GROUP_NAME]: Individual (Mai Van Quan - 2A202600475)
+- [REPO_URL]: https://github.com/maivanquan-00/2A202600475-MaiVanQuan-Day13
 - [MEMBERS]:
-  - Member A: Alice | Role: Logging & PII
-  - Member B: Bob | Role: Tracing & Enrichment
-  - Member C: Charlie | Role: SLO & Alerts
-  - Member D: David | Role: Load Test & Dashboard
-  - Member E: Eve | Role: Demo & Report
+  - Member A: Mai Van Quan | Role: All Tasks (Logging, Tracing, SLOs, Dashboard, Response)
 
 ---
 
-## 2. Group Performance (Auto-Verified)
+## 2. Performance (Auto-Verified)
 - [VALIDATE_LOGS_FINAL_SCORE]: 100/100
 - [TOTAL_TRACES_COUNT]: 15
 - [PII_LEAKS_FOUND]: 0
 
 ---
 
-## 3. Technical Evidence (Group)
+## 3. Technical Evidence
 
 ### 3.1 Logging & Tracing
 - [EVIDENCE_CORRELATION_ID_SCREENSHOT]: screenshot_correlation.png
@@ -44,7 +40,7 @@
 
 ---
 
-## 4. Incident Response (Group)
+## 4. Incident Response
 - [SCENARIO_NAME]: rag_slow
 - [SYMPTOMS_OBSERVED]: High latency in QA endpoint.
 - [ROOT_CAUSE_PROVED_BY]: Trace ID or Log Line
@@ -53,27 +49,11 @@
 
 ---
 
-## 5. Individual Contributions & Evidence
+## 5. Contributions & Evidence
 
-### Alice
-- [TASKS_COMPLETED]: Configured structured logging and PII redaction.
-- [EVIDENCE_LINK]: commit-hash-1
-
-### Bob
-- [TASKS_COMPLETED]: Set up Langfuse tracing and enriched span attributes.
-- [EVIDENCE_LINK]: commit-hash-2
-
-### Charlie
-- [TASKS_COMPLETED]: Wrote SLO specifications and alerts for Prometheus.
-- [EVIDENCE_LINK]: commit-hash-3
-
-### David
-- [TASKS_COMPLETED]: Completed dashboard with 6 panels and conducted load tests.
-- [EVIDENCE_LINK]: commit-hash-4
-
-### Eve
-- [TASKS_COMPLETED]: Investigated incidents and documented findings in the report.
-- [EVIDENCE_LINK]: commit-hash-5
+### Mai Van Quan (2A202600475)
+- [TASKS_COMPLETED]: Completed all requirements (Logging, PII Redaction, Tracing, SLOs, Dashboard, Incident Response).
+- [EVIDENCE_LINK]: commit-hash
 
 ---
 
